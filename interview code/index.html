@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interview Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Interview Tasks</h1>
+</header>
+
+<section class="dashboard">
+    <h2>Dashboard</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Total Users</h3>
+            <p id="users"></p>
+        </div>
+        <div class="card">
+            <h3>Active Users</h3>
+            <p id="active"></p>
+        </div>
+        <div class="card">
+            <h3>Pending Requests</h3>
+            <p id="pending"></p>
+        </div>
+    </div>
+</section>
+
+<section class="form-section">
+    <h2>Registration Form</h2>
+    <form id="registerForm">
+        <input type="text" id="name" placeholder="Full Name">
+        <small class="error" id="nameError"></small>
+
+        <input type="text" id="email" placeholder="Email">
+        <small class="error" id="emailError"></small>
+
+        <input type="password" id="password" placeholder="Password">
+        <small class="error" id="passwordError"></small>
+
+        <input type="password" id="confirmPassword" placeholder="Confirm Password">
+        <small class="error" id="confirmError"></small>
+
+        <button type="submit">Submit</button>
+        <p id="successMessage"></p>
+    </form>
+</section>
+
+<section class="user-section">
+    <h2>User List</h2>
+
+    <div class="controls">
+        <input type="text" id="search" placeholder="Search by name">
+        <select id="roleFilter">
+            <option value="All">All</option>
+            <option value="Admin">Admin</option>
+            <option value="User">User</option>
+        </select>
+    </div>
+
+    <ul id="userList"></ul>
+    <p id="noResults"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
